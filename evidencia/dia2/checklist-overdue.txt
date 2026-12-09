@@ -1,0 +1,46 @@
+ evidencia/dia1/uso-integrador.json                 | 250 +++++++++++++++++++--
+ specs/overdue.md                                   |  42 ++++
+ .../com/taskflow/controller/TaskController.java    |   8 +
+ .../java/com/taskflow/service/TaskService.java     |   8 +
+ .../com/taskflow/slice/TaskControllerTest.java     |  22 ++
+ .../java/com/taskflow/unit/TaskServiceTest.java    |  30 +++
+ 6 files changed, 346 insertions(+), 14 deletions(-)
+22	0	src/test/java/com/taskflow/slice/TaskControllerTest.java
+30	0	src/test/java/com/taskflow/unit/TaskServiceTest.java
+
++    /** GET /tasks/overdue — tareas vencidas ordenadas por fecha límite ascendente. */
++    /** Lista solo tareas vencidas, ordenadas por fecha límite ascendente. */
+
+MUTANTE: quitado .sorted(TaskOrders.POR_FECHA) de vencidas()
+
+[ERROR] Tests run: 8, Failures: 1, Errors: 0, Skipped: 0
+[INFO] BUILD FAILURE
+RESTAURADO: TaskService.java quedó exactamente como estaba.
+
+
++                .andExpect(jsonPath("$[1].title").value("Más reciente"));
+
+
++                .filter(Task::estaVencida)
++                .sorted(TaskOrders.POR_FECHA)
+
+
+[INFO] Tests run: 69, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS
+
+12	0	src/test/java/com/taskflow/slice/TaskControllerTest.java
+37	0	src/test/java/com/taskflow/unit/TaskServiceTest.java
+
++    /** GET /tasks/overdue — tareas vencidas ordenadas por fecha límite ascendente. */
++    /** Lista solo tareas vencidas, ordenadas por fecha límite ascendente. */
+
+MUTANTE: quitado .sorted(TaskOrders.POR_FECHA) de vencidas()
+
+[ERROR] Tests run: 8, Failures: 1, Errors: 0, Skipped: 0
+[INFO] BUILD FAILURE
+RESTAURADO: TaskService.java quedó exactamente como estaba.
+
+
+[INFO] Tests run: 69, Failures: 0, Errors: 0, Skipped: 0
+[INFO] BUILD SUCCESS
+

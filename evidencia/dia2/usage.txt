@@ -1,0 +1,5 @@
+Get-Clipboard | Set-Content evidencia\dia2\usage.txt
+
+--- al empezar el dia (MP-2) ---
+Plan       ■■■■■■■■■■■■■■■■■■■■ 0% used • resets in 24 days
+           12 / 1,500 AIC

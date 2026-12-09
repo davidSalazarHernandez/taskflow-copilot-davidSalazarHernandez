@@ -1,19 +1,241 @@
 {
-  "totalPremiumRequestCost": 0,
-  "totalUserRequests": 0,
-  "totalNanoAiu": 0,
-  "totalApiDurationMs": 0,
-  "sessionStartTime": "2026-12-09T19:10:26.044Z",
-  "codeChanges": {
-    "linesAdded": 0,
-    "linesRemoved": 0,
-    "filesModifiedCount": 0,
-    "filesModified": []
+  "totalPremiumRequestCost": 2,
+  "totalUserRequests": 2,
+  "totalNanoAiu": 753378000,
+  "aiCreditsStatus": "complete",
+  "tokenDetails": {
+    "input": {
+      "tokenCount": 14721
+    },
+    "cache_read": {
+      "tokenCount": 239215
+    },
+    "cache_write": {
+      "tokenCount": 23866
+    },
+    "output": {
+      "tokenCount": 5713
+    }
   },
-  "modelMetrics": {},
-  "agentMetrics": {},
-  "providerModelMetrics": [],
+  "totalApiDurationMs": 42573,
+  "sessionStartTime": "2026-12-09T19:00:22.255Z",
+  "codeChanges": {
+    "linesAdded": 60,
+    "linesRemoved": 1,
+    "filesModifiedCount": 1,
+    "filesModified": [
+      "C:\\Users\\witch\\taskflow-copilot-davidSalazarHernandez\\docs\\ARQUITECTURA.md"
+    ]
+  },
+  "modelMetrics": {
+    "gpt-6-luna": {
+      "requests": {
+        "count": 9,
+        "cost": 2
+      },
+      "usage": {
+        "inputTokens": 256626,
+        "outputTokens": 4441,
+        "cacheReadTokens": 232733,
+        "cacheWriteTokens": 23866,
+        "reasoningTokens": 1996
+      },
+      "cacheExpiresAt": "2026-12-09T19:35:43.140Z",
+      "totalNanoAiu": 753378000,
+      "aiCreditsStatus": "complete",
+      "tokenDetails": {
+        "input": {
+          "tokenCount": 27
+        },
+        "cache_read": {
+          "tokenCount": 232733
+        },
+        "cache_write": {
+          "tokenCount": 23866
+        },
+        "output": {
+          "tokenCount": 4441
+        }
+      }
+    },
+    "copilot-search-a": {
+      "requests": {
+        "count": 3,
+        "cost": 0
+      },
+      "usage": {
+        "inputTokens": 21176,
+        "outputTokens": 1272,
+        "cacheReadTokens": 6482,
+        "cacheWriteTokens": 0
+      },
+      "totalNanoAiu": 0,
+      "aiCreditsStatus": "complete",
+      "tokenDetails": {
+        "input": {
+          "tokenCount": 14694
+        },
+        "cache_read": {
+          "tokenCount": 6482
+        },
+        "cache_write": {
+          "tokenCount": 0
+        },
+        "output": {
+          "tokenCount": 1272
+        }
+      }
+    }
+  },
+  "agentMetrics": {
+    "main": {
+      "totalApiDurationMs": 37573,
+      "totalNanoAiu": 753378000,
+      "modelMetrics": {
+        "gpt-6-luna": {
+          "requests": {
+            "count": 9,
+            "cost": 2
+          },
+          "usage": {
+            "inputTokens": 256626,
+            "outputTokens": 4441,
+            "cacheReadTokens": 232733,
+            "cacheWriteTokens": 23866,
+            "reasoningTokens": 1996
+          },
+          "totalNanoAiu": 753378000,
+          "tokenDetails": {
+            "input": {
+              "tokenCount": 27
+            },
+            "cache_read": {
+              "tokenCount": 232733
+            },
+            "cache_write": {
+              "tokenCount": 23866
+            },
+            "output": {
+              "tokenCount": 4441
+            }
+          }
+        }
+      }
+    },
+    "search-subagent": {
+      "agentName": "search-subagent",
+      "invocationCount": 1,
+      "totalApiDurationMs": 5000,
+      "totalNanoAiu": 0,
+      "modelMetrics": {
+        "copilot-search-a": {
+          "requests": {
+            "count": 3,
+            "cost": 0
+          },
+          "usage": {
+            "inputTokens": 21176,
+            "outputTokens": 1272,
+            "cacheReadTokens": 6482,
+            "cacheWriteTokens": 0
+          },
+          "totalNanoAiu": 0,
+          "tokenDetails": {
+            "input": {
+              "tokenCount": 14694
+            },
+            "cache_read": {
+              "tokenCount": 6482
+            },
+            "cache_write": {
+              "tokenCount": 0
+            },
+            "output": {
+              "tokenCount": 1272
+            }
+          }
+        }
+      }
+    }
+  },
+  "providerModelMetrics": [
+    {
+      "provider": {
+        "id": "copilot",
+        "label": "GitHub Copilot",
+        "kind": "copilot"
+      },
+      "modelId": "gpt-6-luna",
+      "metrics": {
+        "requests": {
+          "count": 9,
+          "cost": 2
+        },
+        "usage": {
+          "inputTokens": 256626,
+          "outputTokens": 4441,
+          "cacheReadTokens": 232733,
+          "cacheWriteTokens": 23866,
+          "reasoningTokens": 1996
+        },
+        "totalNanoAiu": 753378000,
+        "aiCreditsStatus": "complete",
+        "tokenDetails": {
+          "input": {
+            "tokenCount": 27
+          },
+          "cache_read": {
+            "tokenCount": 232733
+          },
+          "cache_write": {
+            "tokenCount": 23866
+          },
+          "output": {
+            "tokenCount": 4441
+          }
+        }
+      },
+      "modelDisplayName": "GPT-6 Luna"
+    },
+    {
+      "provider": {
+        "id": "copilot",
+        "label": "GitHub Copilot",
+        "kind": "copilot"
+      },
+      "modelId": "copilot-search-a",
+      "metrics": {
+        "requests": {
+          "count": 3,
+          "cost": 0
+        },
+        "usage": {
+          "inputTokens": 21176,
+          "outputTokens": 1272,
+          "cacheReadTokens": 6482,
+          "cacheWriteTokens": 0
+        },
+        "totalNanoAiu": 0,
+        "aiCreditsStatus": "complete",
+        "tokenDetails": {
+          "input": {
+            "tokenCount": 14694
+          },
+          "cache_read": {
+            "tokenCount": 6482
+          },
+          "cache_write": {
+            "tokenCount": 0
+          },
+          "output": {
+            "tokenCount": 1272
+          }
+        }
+      },
+      "modelDisplayName": "Copilot Agent A"
+    }
+  ],
   "currentModel": "gpt-6-luna",
-  "lastCallInputTokens": 0,
-  "lastCallOutputTokens": 0
+  "lastCallInputTokens": 34679,
+  "lastCallOutputTokens": 39
 }

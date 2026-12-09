@@ -1,0 +1,1 @@
+Get-Clipboard | Set-Content evidencia\dia2\usage.txt
