@@ -1,14 +1,9 @@
 # Proyecto final · Semana 3 · GitHub Copilot
 
-> Plantilla del documento del proyecto final. Se copia a `semana3/README.md` de tu repo
-> `taskflow-copilot-davidSalazaeHernandez` y se llena **con datos de tu repo**: cada sección dice de dónde
-> sale cada valor. Borra las líneas que empiezan con `>` cuando termines.
-
 **Alumno:** `David Alejandro Salazar Hernández` · **Usuario de GitHub:** `davidSalazarHernandez`
 
 ## 1. Qué construí
 
-> Marca **una** fila con `x` y borra las otras dos.
 
 | | Feature | Especificación |
 |---|---|---|
@@ -22,8 +17,6 @@
 
 ## 3. Cómo lo hice
 
-> Una fila por paso. La columna «Evidencia» apunta a un archivo de esta carpeta o a un comando que
-> cualquiera puede repetir.
 
 | Paso | Qué hice | Evidencia |
 |---|---|---|
@@ -36,23 +29,14 @@
 
 ## 4. Qué hizo el agente y qué corregí yo
 
-> Una fila por cada cosa que **no** quedó como la pedía la spec o la checklist: la encontró el
-> revisor, Copilot code review, un test, `verificar.ps1` o tú leyendo el diff. Si el agente la
-> corrigió con un prompt tuyo, dilo; si la corregiste a mano, también. Los hallazgos **falsos**
-> (el revisor o Copilot pidieron algo que no hacía falta) también van: en «Qué hizo mal» escribe lo que
-> pidieron y en «Cómo quedó» cómo comprobaste que era falso.
 
 | # | Qué hizo mal el agente (archivo) | Quién lo detectó | Cómo quedó corregido |
 |---|---|---|---|
-| 1 | `nada` | `yo` | `cambio a mano en el archivo verificar.ps1 se agrego el código . (Join-Path $PSScriptRoot 'casos-search.ps1')` |
+| 1 | `verificar.ps1 no cargaba casos-search.ps1 y agregaste la línea a mano` | `yo` | `cambio a mano en el archivo verificar.ps1 se agrego el código . (Join-Path $PSScriptRoot 'casos-search.ps1')` |
 
 **Lo que el agente hizo bien a la primera** (una o dos líneas): `todo hizo bien el agente`
 
 ## 5. Comprobaciones REST
-
-> Pega completa la salida de
-> `pwsh -NoProfile -File .github/skills/verificar-taskflow/verificar.ps1` en la rama `main` después
-> del merge (la última línea es `RESULTADO:`).
 
 ```text
 Repositorio: C:\Users\witch\taskflow-copilot-davidSalazarHernandez
@@ -79,10 +63,6 @@ RESULTADO: 14/14 OK
 ```
 
 ## 6. Créditos de la semana
-
-> **De dónde sale cada número.** El total del mes: `https://github.com/settings/billing`, en el
-> resumen por producto, el de Copilot (con **View details** ves el detalle). Los del proyecto final:
-> la línea `AI Credits` que imprime cada `copilot -p` al terminar.
 
 | Qué | AI credits |
 |---|---|
