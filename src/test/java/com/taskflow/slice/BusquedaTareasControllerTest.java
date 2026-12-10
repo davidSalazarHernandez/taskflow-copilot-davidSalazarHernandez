@@ -54,6 +54,27 @@ class BusquedaTareasControllerTest {
     }
 
     @Test
+    void buscarTareas_sinDistinguirMayusculas_devuelve200ConResultados() throws Exception {
+        when(taskService.buscarPorTitulo("API")).thenReturn(List.of(
+                tarea(9L, "Documentar la API con Swagger"),
+                tarea(5L, "Optimizar consultas de la API")));
+
+        mockMvc.perform(get("/tasks/search").param("q", "API"))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$[0].id").value(9))
+                .andExpect(jsonPath("$[1].id").value(5));
+    }
+
+    @Test
+    void buscarTareas_sinCoincidencias_devuelve200ConListaVacia() throws Exception {
+        when(taskService.buscarPorTitulo("zzz")).thenReturn(List.of());
+
+        mockMvc.perform(get("/tasks/search").param("q", "zzz"))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.length()").value(0));
+    }
+
+    @Test
     void buscarTareas_sinParametro_devuelve400ConMensajeUniforme() throws Exception {
         when(taskService.buscarPorTitulo(null))
                 .thenThrow(new TaskValidationException("El parámetro 'q' es obligatorio."));

@@ -39,10 +39,10 @@ index 839fc95..bc8ba2e 100644
  }
 diff --git a/src/test/java/com/taskflow/slice/BusquedaTareasControllerTest.java b/src/test/java/com/taskflow/slice/BusquedaTareasControllerTest.java
 new file mode 100644
-index 0000000..f55d737
+index 0000000..716c15a
 --- /dev/null
 +++ b/src/test/java/com/taskflow/slice/BusquedaTareasControllerTest.java
-@@ -0,0 +1,73 @@
+@@ -0,0 +1,94 @@
 +package com.taskflow.slice;
 +
 +import com.taskflow.controller.TaskController;
@@ -96,6 +96,27 @@ index 0000000..f55d737
 +                .andExpect(jsonPath("$[0].title").value("Documentar la API con Swagger"))
 +                .andExpect(jsonPath("$[1].id").value(5))
 +                .andExpect(jsonPath("$[1].title").value("Optimizar consultas de la API"));
++    }
++
++    @Test
++    void buscarTareas_sinDistinguirMayusculas_devuelve200ConResultados() throws Exception {
++        when(taskService.buscarPorTitulo("API")).thenReturn(List.of(
++                tarea(9L, "Documentar la API con Swagger"),
++                tarea(5L, "Optimizar consultas de la API")));
++
++        mockMvc.perform(get("/tasks/search").param("q", "API"))
++                .andExpect(status().isOk())
++                .andExpect(jsonPath("$[0].id").value(9))
++                .andExpect(jsonPath("$[1].id").value(5));
++    }
++
++    @Test
++    void buscarTareas_sinCoincidencias_devuelve200ConListaVacia() throws Exception {
++        when(taskService.buscarPorTitulo("zzz")).thenReturn(List.of());
++
++        mockMvc.perform(get("/tasks/search").param("q", "zzz"))
++                .andExpect(status().isOk())
++                .andExpect(jsonPath("$.length()").value(0));
 +    }
 +
 +    @Test
